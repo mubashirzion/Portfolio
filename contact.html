@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Mubashiruzzaman Zion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1><a href="index.html">Mubashiruzzaman Zion</a></h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+ <section>
+  <h2>Find Me Online</h2>
+  <a class="link" href="https://github.com/mubashirzion" target="_blank">GitHub</a>
+  <a class="link" href="https://linkedin.com/in/mubashirzion" target="_blank">LinkedIn</a>
+  <a class="link" href="https://mail.google.com/mail/?view=cm&to=mubashirzion@gmail.com" target="_blank">Email</a>
+</section>
+    <h2>Contact Me</h2>
+
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name">
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message"></textarea>
+
+      <label>Interests:</label>
+      <label class="option"><input type="checkbox" name="interest" value="Web Design"> Web Design</label>
+      <label class="option"><input type="checkbox" name="interest" value="Programming"> Programming</label>
+      <label class="option"><input type="checkbox" name="interest" value="Database"> Database</label>
+
+      <label>Gender:</label>
+      <label class="option"><input type="radio" name="gender" value="Male"> Male</label>
+      <label class="option"><input type="radio" name="gender" value="Female"> Female</label>
+
+      <label for="dept">Department / Course</label>
+      <select id="dept" name="dept">
+        <option value="CSE">CSE</option>
+        <option value="EEE">EEE</option>
+        <option value="BBA">BBA</option>
+      </select>
+
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset">
+      <input type="button" value="Alert" onclick="alert('Form alert!')">
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Mubashiruzzaman Zion</p>
+  </footer>
+
+</body>
+
+</html>
